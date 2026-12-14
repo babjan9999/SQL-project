@@ -1,7 +1,7 @@
-/****** Script for SelectTopNRows command from SSMS  ******/
+/****** Test change for pull request  ******/
 
 alter VIEW TestVW
 as
 SELECT TOP (1000) [Id]
       ,[FullName]
-  FROM [FabricDB].[dbo].[tblFabricTest] where [FullName]='Barjan'
+  FROM [FabricDB].[dbo].[tblFabricTest]
