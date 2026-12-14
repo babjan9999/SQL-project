@@ -1,6 +1,6 @@
 /****** Test change for pull request  ******/
 
-alter VIEW TestVW
+create or alter VIEW TestVW
 as
 SELECT TOP (1000) [Id]
       ,[FullName]
